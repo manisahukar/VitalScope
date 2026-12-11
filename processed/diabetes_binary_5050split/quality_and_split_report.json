@@ -1,0 +1,230 @@
+{
+  "dataset_key": "diabetes_binary_5050split",
+  "filename": "diabetes_binary_5050split_health_indicators_BRFSS2015.csv",
+  "description": "Balanced 50/50 binary subsample (50.00% non-diabetes vs 50.00% diabetes).",
+  "rows": 70692,
+  "columns": 22,
+  "column_names": [
+    "Diabetes_binary",
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "AnyHealthcare",
+    "NoDocbcCost",
+    "GenHlth",
+    "MentHlth",
+    "PhysHlth",
+    "DiffWalk",
+    "Sex",
+    "Age",
+    "Education",
+    "Income"
+  ],
+  "raw_dtypes": {
+    "Diabetes_binary": "float64",
+    "HighBP": "float64",
+    "HighChol": "float64",
+    "CholCheck": "float64",
+    "BMI": "float64",
+    "Smoker": "float64",
+    "Stroke": "float64",
+    "HeartDiseaseorAttack": "float64",
+    "PhysActivity": "float64",
+    "Fruits": "float64",
+    "Veggies": "float64",
+    "HvyAlcoholConsump": "float64",
+    "AnyHealthcare": "float64",
+    "NoDocbcCost": "float64",
+    "GenHlth": "float64",
+    "MentHlth": "float64",
+    "PhysHlth": "float64",
+    "DiffWalk": "float64",
+    "Sex": "float64",
+    "Age": "float64",
+    "Education": "float64",
+    "Income": "float64"
+  },
+  "missing_values_total": 0,
+  "missing_values_per_col": {
+    "Diabetes_binary": 0,
+    "HighBP": 0,
+    "HighChol": 0,
+    "CholCheck": 0,
+    "BMI": 0,
+    "Smoker": 0,
+    "Stroke": 0,
+    "HeartDiseaseorAttack": 0,
+    "PhysActivity": 0,
+    "Fruits": 0,
+    "Veggies": 0,
+    "HvyAlcoholConsump": 0,
+    "AnyHealthcare": 0,
+    "NoDocbcCost": 0,
+    "GenHlth": 0,
+    "MentHlth": 0,
+    "PhysHlth": 0,
+    "DiffWalk": 0,
+    "Sex": 0,
+    "Age": 0,
+    "Education": 0,
+    "Income": 0
+  },
+  "non_integer_columns": [],
+  "valid_value_violations": {},
+  "bmi_outliers_summary": {
+    "min": 12.0,
+    "max": 98.0,
+    "count_lt_15": 17,
+    "count_gt_60": 260
+  },
+  "duplicates": {
+    "exact_full_row_duplicates": 1635,
+    "exact_full_row_duplicate_pct": 2.31,
+    "unique_full_rows": 69057,
+    "feature_profile_duplicates": 2043,
+    "conflicting_label_profiles": 408
+  },
+  "original_class_distribution": {
+    "0": {
+      "label": "No Diabetes (incl. prediabetes)",
+      "count": 35346,
+      "pct": 50.0
+    },
+    "1": {
+      "label": "Diabetes",
+      "count": 35346,
+      "pct": 50.0
+    }
+  },
+  "cleaned_dtypes": {
+    "Diabetes_binary": "int8",
+    "HighBP": "int8",
+    "HighChol": "int8",
+    "CholCheck": "int8",
+    "BMI": "int8",
+    "Smoker": "int8",
+    "Stroke": "int8",
+    "HeartDiseaseorAttack": "int8",
+    "PhysActivity": "int8",
+    "Fruits": "int8",
+    "Veggies": "int8",
+    "HvyAlcoholConsump": "int8",
+    "AnyHealthcare": "int8",
+    "NoDocbcCost": "int8",
+    "GenHlth": "int8",
+    "MentHlth": "int8",
+    "PhysHlth": "int8",
+    "DiffWalk": "int8",
+    "Sex": "int8",
+    "Age": "int8",
+    "Education": "int8",
+    "Income": "int8"
+  },
+  "split_summary": {
+    "strategy": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42) grouped by exact feature profile",
+    "train_rows": 56552,
+    "train_pct": 80.0,
+    "test_rows": 14140,
+    "test_pct": 20.0,
+    "train_test_feature_profile_overlap": 0,
+    "train_class_distribution": {
+      "0": {
+        "label": "No Diabetes (incl. prediabetes)",
+        "count": 28276,
+        "pct": 50.0
+      },
+      "1": {
+        "label": "Diabetes",
+        "count": 28276,
+        "pct": 50.0
+      }
+    },
+    "test_class_distribution": {
+      "0": {
+        "label": "No Diabetes (incl. prediabetes)",
+        "count": 7070,
+        "pct": 50.0
+      },
+      "1": {
+        "label": "Diabetes",
+        "count": 7070,
+        "pct": 50.0
+      }
+    }
+  },
+  "preprocessing_summary": {
+    "fitted_on": "X_train_only",
+    "robust_scaled_features": [
+      "BMI",
+      "MentHlth",
+      "PhysHlth"
+    ],
+    "standard_scaled_features": [
+      "GenHlth",
+      "Age",
+      "Education",
+      "Income"
+    ],
+    "passthrough_binary_features": [
+      "HighBP",
+      "HighChol",
+      "CholCheck",
+      "Smoker",
+      "Stroke",
+      "HeartDiseaseorAttack",
+      "PhysActivity",
+      "Fruits",
+      "Veggies",
+      "HvyAlcoholConsump",
+      "AnyHealthcare",
+      "NoDocbcCost",
+      "DiffWalk",
+      "Sex"
+    ],
+    "output_feature_order": [
+      "BMI",
+      "MentHlth",
+      "PhysHlth",
+      "GenHlth",
+      "Age",
+      "Education",
+      "Income",
+      "HighBP",
+      "HighChol",
+      "CholCheck",
+      "Smoker",
+      "Stroke",
+      "HeartDiseaseorAttack",
+      "PhysActivity",
+      "Fruits",
+      "Veggies",
+      "HvyAlcoholConsump",
+      "AnyHealthcare",
+      "NoDocbcCost",
+      "DiffWalk",
+      "Sex"
+    ],
+    "train_balanced_class_weights": {
+      "0": 1.0,
+      "1": 1.0
+    }
+  },
+  "saved_files": [
+    "X_train.csv",
+    "X_test.csv",
+    "X_train_preprocessed.csv",
+    "X_test_preprocessed.csv",
+    "y_train.csv",
+    "y_test.csv",
+    "preprocessor.joblib",
+    "quality_and_split_report.json"
+  ]
+}

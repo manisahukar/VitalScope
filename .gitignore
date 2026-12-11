@@ -1,0 +1,12 @@
+﻿node_modules/
+venv/
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.vite/
+*.log

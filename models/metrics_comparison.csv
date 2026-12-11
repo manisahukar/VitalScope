@@ -1,0 +1,10 @@
+dataset,dataset_label,algorithm,algorithm_label,accuracy,balanced_accuracy,precision,recall,f1_score,averaging_mode,train_seconds,verified_reload
+diabetes_binary,Binary (Imbalanced),logistic_regression,Logistic Regression,0.7334,0.7463,0.3129,0.7642,0.4441,binary,3.27,True
+diabetes_binary,Binary (Imbalanced),random_forest,Random Forest,0.7585,0.7424,0.3313,0.7201,0.4538,binary,22.31,True
+diabetes_binary,Binary (Imbalanced),gradient_boosting,Gradient Boosting,0.7225,0.7537,0.3082,0.7969,0.4445,binary,9.46,True
+diabetes_binary_5050split,Binary (50/50 Split),logistic_regression,Logistic Regression,0.7472,0.7472,0.7375,0.7675,0.7522,binary,0.4,True
+diabetes_binary_5050split,Binary (50/50 Split),random_forest,Random Forest,0.7484,0.7484,0.7275,0.7942,0.7594,binary,3.18,True
+diabetes_binary_5050split,Binary (50/50 Split),gradient_boosting,Gradient Boosting,0.7478,0.7478,0.7267,0.7943,0.759,binary,1.32,True
+diabetes_012,3-Class (0/1/2),logistic_regression,Logistic Regression,0.6425,0.5174,0.4439,0.5174,0.4241,macro,11.54,True
+diabetes_012,3-Class (0/1/2),random_forest,Random Forest,0.7251,0.5033,0.4317,0.5033,0.4375,macro,30.79,True
+diabetes_012,3-Class (0/1/2),gradient_boosting,Gradient Boosting,0.6234,0.5246,0.4452,0.5246,0.4206,macro,9.69,True

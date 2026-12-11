@@ -1,0 +1,10 @@
+dataset,algorithm,algorithm_label,class_name,precision,recall,f1_score,support
+diabetes_012,logistic_regression,Logistic Regression,No Diabetes,0.9522,0.6591,0.779,42740
+diabetes_012,logistic_regression,Logistic Regression,Prediabetes,0.0306,0.3067,0.0557,926
+diabetes_012,logistic_regression,Logistic Regression,Diabetes,0.349,0.5865,0.4376,7069
+diabetes_012,random_forest,Random Forest,No Diabetes,0.9385,0.7392,0.827,42740
+diabetes_012,random_forest,Random Forest,Prediabetes,0.0309,0.041,0.0353,926
+diabetes_012,random_forest,Random Forest,Diabetes,0.3255,0.7297,0.4502,7069
+diabetes_012,gradient_boosting,Gradient Boosting,No Diabetes,0.957,0.6297,0.7596,42740
+diabetes_012,gradient_boosting,Gradient Boosting,Prediabetes,0.0297,0.3186,0.0543,926
+diabetes_012,gradient_boosting,Gradient Boosting,Diabetes,0.3488,0.6255,0.4479,7069

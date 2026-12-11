@@ -1,0 +1,176 @@
+{
+  "diabetes_binary": {
+    "logistic_regression": {
+      "labels": [
+        "No Diabetes",
+        "Diabetes"
+      ],
+      "matrix": [
+        [
+          31805,
+          11862
+        ],
+        [
+          1667,
+          5403
+        ]
+      ]
+    },
+    "random_forest": {
+      "labels": [
+        "No Diabetes",
+        "Diabetes"
+      ],
+      "matrix": [
+        [
+          33392,
+          10275
+        ],
+        [
+          1979,
+          5091
+        ]
+      ]
+    },
+    "gradient_boosting": {
+      "labels": [
+        "No Diabetes",
+        "Diabetes"
+      ],
+      "matrix": [
+        [
+          31023,
+          12644
+        ],
+        [
+          1436,
+          5634
+        ]
+      ]
+    }
+  },
+  "diabetes_binary_5050split": {
+    "logistic_regression": {
+      "labels": [
+        "No Diabetes",
+        "Diabetes"
+      ],
+      "matrix": [
+        [
+          5139,
+          1931
+        ],
+        [
+          1644,
+          5426
+        ]
+      ]
+    },
+    "random_forest": {
+      "labels": [
+        "No Diabetes",
+        "Diabetes"
+      ],
+      "matrix": [
+        [
+          4967,
+          2103
+        ],
+        [
+          1455,
+          5615
+        ]
+      ]
+    },
+    "gradient_boosting": {
+      "labels": [
+        "No Diabetes",
+        "Diabetes"
+      ],
+      "matrix": [
+        [
+          4958,
+          2112
+        ],
+        [
+          1454,
+          5616
+        ]
+      ]
+    }
+  },
+  "diabetes_012": {
+    "logistic_regression": {
+      "labels": [
+        "No Diabetes",
+        "Prediabetes",
+        "Diabetes"
+      ],
+      "matrix": [
+        [
+          28169,
+          7231,
+          7340
+        ],
+        [
+          249,
+          284,
+          393
+        ],
+        [
+          1165,
+          1758,
+          4146
+        ]
+      ]
+    },
+    "random_forest": {
+      "labels": [
+        "No Diabetes",
+        "Prediabetes",
+        "Diabetes"
+      ],
+      "matrix": [
+        [
+          31593,
+          982,
+          10165
+        ],
+        [
+          367,
+          38,
+          521
+        ],
+        [
+          1702,
+          209,
+          5158
+        ]
+      ]
+    },
+    "gradient_boosting": {
+      "labels": [
+        "No Diabetes",
+        "Prediabetes",
+        "Diabetes"
+      ],
+      "matrix": [
+        [
+          26912,
+          7975,
+          7853
+        ],
+        [
+          230,
+          295,
+          401
+        ],
+        [
+          979,
+          1668,
+          4422
+        ]
+      ]
+    }
+  }
+}

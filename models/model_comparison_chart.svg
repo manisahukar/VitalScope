@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="500" viewBox="0 0 1020 500">
+<style>
+  text { font-family: system-ui, -apple-system, Segoe UI, sans-serif; fill: #1e293b; }
+  .title { font-size: 16px; font-weight: 700; }
+  .subtitle { font-size: 12px; fill: #475569; }
+  .label { font-size: 12px; font-weight: 500; }
+  .val { font-size: 11px; fill: #334155; }
+  .axis { font-size: 11px; fill: #64748b; }
+</style>
+<rect width="1020" height="500" fill="#ffffff" rx="8"/>
+<text x="24" y="30" class="title">Model Comparison Across All Three BRFSS 2015 Datasets</text>
+<text x="24" y="48" class="subtitle">Balanced Accuracy vs. F1-Score (macro for 3-class, binary for 2-class) on held-out leakage-safe test sets</text>
+<rect x="730" y="20" width="12" height="12" rx="2" fill="#2563eb"/>
+<text x="748" y="30" class="label">Balanced Accuracy</text>
+<rect x="875" y="20" width="12" height="12" rx="2" fill="#0d9488"/>
+<text x="893" y="30" class="label">F1-Score</text>
+<line x1="300.0" y1="72" x2="300.0" y2="448" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="300.0" y="466" text-anchor="middle" class="axis">0%</text>
+<line x1="434.0" y1="72" x2="434.0" y2="448" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="434.0" y="466" text-anchor="middle" class="axis">20%</text>
+<line x1="568.0" y1="72" x2="568.0" y2="448" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="568.0" y="466" text-anchor="middle" class="axis">40%</text>
+<line x1="702.0" y1="72" x2="702.0" y2="448" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="702.0" y="466" text-anchor="middle" class="axis">60%</text>
+<line x1="836.0" y1="72" x2="836.0" y2="448" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="836.0" y="466" text-anchor="middle" class="axis">80%</text>
+<line x1="970.0" y1="72" x2="970.0" y2="448" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="970.0" y="466" text-anchor="middle" class="axis">100%</text>
+<text x="290" y="96.9" text-anchor="end" class="label">Binary (Imbalanced) — Logistic Regression</text>
+<rect x="300" y="78.4" width="500.0" height="13.0" rx="2" fill="#2563eb"/>
+<text x="805.0" y="89.4" class="val">74.6%</text>
+<rect x="300" y="94.4" width="297.5" height="13.0" rx="2" fill="#0d9488"/>
+<text x="602.5" y="105.4" class="val">44.4%</text>
+<text x="290" y="138.7" text-anchor="end" class="label">Binary (Imbalanced) — Random Forest</text>
+<rect x="300" y="120.2" width="497.4" height="13.0" rx="2" fill="#2563eb"/>
+<text x="802.4" y="131.2" class="val">74.2%</text>
+<rect x="300" y="136.2" width="304.0" height="13.0" rx="2" fill="#0d9488"/>
+<text x="609.0" y="147.2" class="val">45.4%</text>
+<text x="290" y="180.4" text-anchor="end" class="label">Binary (Imbalanced) — Gradient Boosting</text>
+<rect x="300" y="161.9" width="505.0" height="13.0" rx="2" fill="#2563eb"/>
+<text x="810.0" y="172.9" class="val">75.4%</text>
+<rect x="300" y="177.9" width="297.8" height="13.0" rx="2" fill="#0d9488"/>
+<text x="602.8" y="188.9" class="val">44.5%</text>
+<line x1="20" y1="197.3" x2="1000" y2="197.3" stroke="#cbd5e1" stroke-width="1"/>
+<text x="290" y="222.2" text-anchor="end" class="label">Binary (50/50 Split) — Logistic Regression</text>
+<rect x="300" y="203.7" width="500.6" height="13.0" rx="2" fill="#2563eb"/>
+<text x="805.6" y="214.7" class="val">74.7%</text>
+<rect x="300" y="219.7" width="504.0" height="13.0" rx="2" fill="#0d9488"/>
+<text x="809.0" y="230.7" class="val">75.2%</text>
+<text x="290" y="264.0" text-anchor="end" class="label">Binary (50/50 Split) — Random Forest</text>
+<rect x="300" y="245.5" width="501.4" height="13.0" rx="2" fill="#2563eb"/>
+<text x="806.4" y="256.5" class="val">74.8%</text>
+<rect x="300" y="261.5" width="508.8" height="13.0" rx="2" fill="#0d9488"/>
+<text x="813.8" y="272.5" class="val">75.9%</text>
+<text x="290" y="305.8" text-anchor="end" class="label">Binary (50/50 Split) — Gradient Boosting</text>
+<rect x="300" y="287.3" width="501.0" height="13.0" rx="2" fill="#2563eb"/>
+<text x="806.0" y="298.3" class="val">74.8%</text>
+<rect x="300" y="303.3" width="508.5" height="13.0" rx="2" fill="#0d9488"/>
+<text x="813.5" y="314.3" class="val">75.9%</text>
+<line x1="20" y1="322.7" x2="1000" y2="322.7" stroke="#cbd5e1" stroke-width="1"/>
+<text x="290" y="347.6" text-anchor="end" class="label">3-Class (0/1/2) — Logistic Regression</text>
+<rect x="300" y="329.1" width="346.7" height="13.0" rx="2" fill="#2563eb"/>
+<text x="651.7" y="340.1" class="val">51.7%</text>
+<rect x="300" y="345.1" width="284.1" height="13.0" rx="2" fill="#0d9488"/>
+<text x="589.1" y="356.1" class="val">42.4%</text>
+<text x="290" y="389.3" text-anchor="end" class="label">3-Class (0/1/2) — Random Forest</text>
+<rect x="300" y="370.8" width="337.2" height="13.0" rx="2" fill="#2563eb"/>
+<text x="642.2" y="381.8" class="val">50.3%</text>
+<rect x="300" y="386.8" width="293.1" height="13.0" rx="2" fill="#0d9488"/>
+<text x="598.1" y="397.8" class="val">43.8%</text>
+<text x="290" y="431.1" text-anchor="end" class="label">3-Class (0/1/2) — Gradient Boosting</text>
+<rect x="300" y="412.6" width="351.5" height="13.0" rx="2" fill="#2563eb"/>
+<text x="656.5" y="423.6" class="val">52.5%</text>
+<rect x="300" y="428.6" width="281.8" height="13.0" rx="2" fill="#0d9488"/>
+<text x="586.8" y="439.6" class="val">42.1%</text>
+</svg>

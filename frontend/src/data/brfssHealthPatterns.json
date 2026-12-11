@@ -1,0 +1,1800 @@
+{
+  "diabetes_binary": {
+    "bmi_distribution": [
+      {
+        "key": "<18.5",
+        "label": "<18.5",
+        "total": 3127,
+        "No Diabetes": 2958,
+        "No Diabetes (%)": 94.6,
+        "Diabetes": 169,
+        "Diabetes (%)": 5.4
+      },
+      {
+        "key": "18.5-24.9",
+        "label": "18.5-24.9",
+        "total": 68953,
+        "No Diabetes": 65025,
+        "No Diabetes (%)": 94.3,
+        "Diabetes": 3928,
+        "Diabetes (%)": 5.7
+      },
+      {
+        "key": "25-29.9",
+        "label": "25-29.9",
+        "total": 93749,
+        "No Diabetes": 83057,
+        "No Diabetes (%)": 88.6,
+        "Diabetes": 10692,
+        "Diabetes (%)": 11.4
+      },
+      {
+        "key": "30-34.9",
+        "label": "30-34.9",
+        "total": 53451,
+        "No Diabetes": 43170,
+        "No Diabetes (%)": 80.77,
+        "Diabetes": 10281,
+        "Diabetes (%)": 19.23
+      },
+      {
+        "key": "35-39.9",
+        "label": "35-39.9",
+        "total": 20663,
+        "No Diabetes": 14994,
+        "No Diabetes (%)": 72.56,
+        "Diabetes": 5669,
+        "Diabetes (%)": 27.44
+      },
+      {
+        "key": "40+",
+        "label": "40+",
+        "total": 13737,
+        "No Diabetes": 9130,
+        "No Diabetes (%)": 66.46,
+        "Diabetes": 4607,
+        "Diabetes (%)": 33.54
+      }
+    ],
+    "bmi_by_class": [
+      {
+        "class_name": "No Diabetes",
+        "mean": 27.81,
+        "median": 27.0,
+        "q25": 24.0,
+        "q75": 31.0
+      },
+      {
+        "class_name": "Diabetes",
+        "mean": 31.94,
+        "median": 31.0,
+        "q25": 27.0,
+        "q75": 35.0
+      }
+    ],
+    "high_bp": [
+      {
+        "key": "0",
+        "label": "No High BP",
+        "total": 144851,
+        "No Diabetes": 136109,
+        "No Diabetes (%)": 93.96,
+        "Diabetes": 8742,
+        "Diabetes (%)": 6.04
+      },
+      {
+        "key": "1",
+        "label": "High BP",
+        "total": 108829,
+        "No Diabetes": 82225,
+        "No Diabetes (%)": 75.55,
+        "Diabetes": 26604,
+        "Diabetes (%)": 24.45
+      }
+    ],
+    "high_chol": [
+      {
+        "key": "0",
+        "label": "No High Chol",
+        "total": 146089,
+        "No Diabetes": 134429,
+        "No Diabetes (%)": 92.02,
+        "Diabetes": 11660,
+        "Diabetes (%)": 7.98
+      },
+      {
+        "key": "1",
+        "label": "High Chol",
+        "total": 107591,
+        "No Diabetes": 83905,
+        "No Diabetes (%)": 77.99,
+        "Diabetes": 23686,
+        "Diabetes (%)": 22.01
+      }
+    ],
+    "gen_hlth": [
+      {
+        "key": "1",
+        "label": "Excellent",
+        "total": 45299,
+        "No Diabetes": 44159,
+        "No Diabetes (%)": 97.48,
+        "Diabetes": 1140,
+        "Diabetes (%)": 2.52
+      },
+      {
+        "key": "2",
+        "label": "Very Good",
+        "total": 89084,
+        "No Diabetes": 82703,
+        "No Diabetes (%)": 92.84,
+        "Diabetes": 6381,
+        "Diabetes (%)": 7.16
+      },
+      {
+        "key": "3",
+        "label": "Good",
+        "total": 75646,
+        "No Diabetes": 62189,
+        "No Diabetes (%)": 82.21,
+        "Diabetes": 13457,
+        "Diabetes (%)": 17.79
+      },
+      {
+        "key": "4",
+        "label": "Fair",
+        "total": 31570,
+        "No Diabetes": 21780,
+        "No Diabetes (%)": 68.99,
+        "Diabetes": 9790,
+        "Diabetes (%)": 31.01
+      },
+      {
+        "key": "5",
+        "label": "Poor",
+        "total": 12081,
+        "No Diabetes": 7503,
+        "No Diabetes (%)": 62.11,
+        "Diabetes": 4578,
+        "Diabetes (%)": 37.89
+      }
+    ],
+    "phys_activity": [
+      {
+        "key": "0",
+        "label": "Inactive",
+        "total": 61760,
+        "No Diabetes": 48701,
+        "No Diabetes (%)": 78.86,
+        "Diabetes": 13059,
+        "Diabetes (%)": 21.14
+      },
+      {
+        "key": "1",
+        "label": "Active",
+        "total": 191920,
+        "No Diabetes": 169633,
+        "No Diabetes (%)": 88.39,
+        "Diabetes": 22287,
+        "Diabetes (%)": 11.61
+      }
+    ],
+    "age_groups": [
+      {
+        "key": "1",
+        "label": "18-24",
+        "total": 5700,
+        "No Diabetes": 5622,
+        "No Diabetes (%)": 98.63,
+        "Diabetes": 78,
+        "Diabetes (%)": 1.37
+      },
+      {
+        "key": "2",
+        "label": "25-29",
+        "total": 7598,
+        "No Diabetes": 7458,
+        "No Diabetes (%)": 98.16,
+        "Diabetes": 140,
+        "Diabetes (%)": 1.84
+      },
+      {
+        "key": "3",
+        "label": "30-34",
+        "total": 11123,
+        "No Diabetes": 10809,
+        "No Diabetes (%)": 97.18,
+        "Diabetes": 314,
+        "Diabetes (%)": 2.82
+      },
+      {
+        "key": "4",
+        "label": "35-39",
+        "total": 13823,
+        "No Diabetes": 13197,
+        "No Diabetes (%)": 95.47,
+        "Diabetes": 626,
+        "Diabetes (%)": 4.53
+      },
+      {
+        "key": "5",
+        "label": "40-44",
+        "total": 16157,
+        "No Diabetes": 15106,
+        "No Diabetes (%)": 93.5,
+        "Diabetes": 1051,
+        "Diabetes (%)": 6.5
+      },
+      {
+        "key": "6",
+        "label": "45-49",
+        "total": 19819,
+        "No Diabetes": 18077,
+        "No Diabetes (%)": 91.21,
+        "Diabetes": 1742,
+        "Diabetes (%)": 8.79
+      },
+      {
+        "key": "7",
+        "label": "50-54",
+        "total": 26314,
+        "No Diabetes": 23226,
+        "No Diabetes (%)": 88.26,
+        "Diabetes": 3088,
+        "Diabetes (%)": 11.74
+      },
+      {
+        "key": "8",
+        "label": "55-59",
+        "total": 30832,
+        "No Diabetes": 26569,
+        "No Diabetes (%)": 86.17,
+        "Diabetes": 4263,
+        "Diabetes (%)": 13.83
+      },
+      {
+        "key": "9",
+        "label": "60-64",
+        "total": 33244,
+        "No Diabetes": 27511,
+        "No Diabetes (%)": 82.75,
+        "Diabetes": 5733,
+        "Diabetes (%)": 17.25
+      },
+      {
+        "key": "10",
+        "label": "65-69",
+        "total": 32194,
+        "No Diabetes": 25636,
+        "No Diabetes (%)": 79.63,
+        "Diabetes": 6558,
+        "Diabetes (%)": 20.37
+      },
+      {
+        "key": "11",
+        "label": "70-74",
+        "total": 23533,
+        "No Diabetes": 18392,
+        "No Diabetes (%)": 78.15,
+        "Diabetes": 5141,
+        "Diabetes (%)": 21.85
+      },
+      {
+        "key": "12",
+        "label": "75-79",
+        "total": 15980,
+        "No Diabetes": 12577,
+        "No Diabetes (%)": 78.7,
+        "Diabetes": 3403,
+        "Diabetes (%)": 21.3
+      },
+      {
+        "key": "13",
+        "label": "80+",
+        "total": 17363,
+        "No Diabetes": 14154,
+        "No Diabetes (%)": 81.52,
+        "Diabetes": 3209,
+        "Diabetes (%)": 18.48
+      }
+    ],
+    "top_correlations": [
+      {
+        "feature": "GenHlth",
+        "correlation": 0.2936
+      },
+      {
+        "feature": "HighBP",
+        "correlation": 0.2631
+      },
+      {
+        "feature": "DiffWalk",
+        "correlation": 0.2183
+      },
+      {
+        "feature": "BMI",
+        "correlation": 0.2168
+      },
+      {
+        "feature": "HighChol",
+        "correlation": 0.2003
+      },
+      {
+        "feature": "Age",
+        "correlation": 0.1774
+      },
+      {
+        "feature": "HeartDiseaseorAttack",
+        "correlation": 0.1773
+      },
+      {
+        "feature": "PhysHlth",
+        "correlation": 0.1713
+      },
+      {
+        "feature": "Income",
+        "correlation": -0.1639
+      },
+      {
+        "feature": "Education",
+        "correlation": -0.1245
+      },
+      {
+        "feature": "PhysActivity",
+        "correlation": -0.1181
+      },
+      {
+        "feature": "Stroke",
+        "correlation": 0.1058
+      },
+      {
+        "feature": "MentHlth",
+        "correlation": 0.0693
+      },
+      {
+        "feature": "CholCheck",
+        "correlation": 0.0648
+      },
+      {
+        "feature": "Smoker",
+        "correlation": 0.0608
+      },
+      {
+        "feature": "HvyAlcoholConsump",
+        "correlation": -0.0571
+      },
+      {
+        "feature": "Veggies",
+        "correlation": -0.0566
+      },
+      {
+        "feature": "Fruits",
+        "correlation": -0.0408
+      },
+      {
+        "feature": "NoDocbcCost",
+        "correlation": 0.0314
+      },
+      {
+        "feature": "Sex",
+        "correlation": 0.0314
+      },
+      {
+        "feature": "AnyHealthcare",
+        "correlation": 0.0163
+      }
+    ],
+    "indicator_summary_stats": [
+      {
+        "feature": "HighBP",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.429,
+        "median": 0.0,
+        "std": 0.495,
+        "corr_with_target": 0.2631
+      },
+      {
+        "feature": "HighChol",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.424,
+        "median": 0.0,
+        "std": 0.494,
+        "corr_with_target": 0.2003
+      },
+      {
+        "feature": "CholCheck",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.963,
+        "median": 1.0,
+        "std": 0.19,
+        "corr_with_target": 0.0648
+      },
+      {
+        "feature": "BMI",
+        "min": 12.0,
+        "max": 98.0,
+        "mean": 28.382,
+        "median": 27.0,
+        "std": 6.609,
+        "corr_with_target": 0.2168
+      },
+      {
+        "feature": "Smoker",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.443,
+        "median": 0.0,
+        "std": 0.497,
+        "corr_with_target": 0.0608
+      },
+      {
+        "feature": "Stroke",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.041,
+        "median": 0.0,
+        "std": 0.197,
+        "corr_with_target": 0.1058
+      },
+      {
+        "feature": "HeartDiseaseorAttack",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.094,
+        "median": 0.0,
+        "std": 0.292,
+        "corr_with_target": 0.1773
+      },
+      {
+        "feature": "PhysActivity",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.757,
+        "median": 1.0,
+        "std": 0.429,
+        "corr_with_target": -0.1181
+      },
+      {
+        "feature": "Fruits",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.634,
+        "median": 1.0,
+        "std": 0.482,
+        "corr_with_target": -0.0408
+      },
+      {
+        "feature": "Veggies",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.811,
+        "median": 1.0,
+        "std": 0.391,
+        "corr_with_target": -0.0566
+      },
+      {
+        "feature": "HvyAlcoholConsump",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.056,
+        "median": 0.0,
+        "std": 0.23,
+        "corr_with_target": -0.0571
+      },
+      {
+        "feature": "AnyHealthcare",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.951,
+        "median": 1.0,
+        "std": 0.216,
+        "corr_with_target": 0.0163
+      },
+      {
+        "feature": "NoDocbcCost",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.084,
+        "median": 0.0,
+        "std": 0.278,
+        "corr_with_target": 0.0314
+      },
+      {
+        "feature": "GenHlth",
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 2.511,
+        "median": 2.0,
+        "std": 1.068,
+        "corr_with_target": 0.2936
+      },
+      {
+        "feature": "MentHlth",
+        "min": 0.0,
+        "max": 30.0,
+        "mean": 3.185,
+        "median": 0.0,
+        "std": 7.413,
+        "corr_with_target": 0.0693
+      },
+      {
+        "feature": "PhysHlth",
+        "min": 0.0,
+        "max": 30.0,
+        "mean": 4.242,
+        "median": 0.0,
+        "std": 8.718,
+        "corr_with_target": 0.1713
+      },
+      {
+        "feature": "DiffWalk",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.168,
+        "median": 0.0,
+        "std": 0.374,
+        "corr_with_target": 0.2183
+      },
+      {
+        "feature": "Sex",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.44,
+        "median": 0.0,
+        "std": 0.496,
+        "corr_with_target": 0.0314
+      },
+      {
+        "feature": "Age",
+        "min": 1.0,
+        "max": 13.0,
+        "mean": 8.032,
+        "median": 8.0,
+        "std": 3.054,
+        "corr_with_target": 0.1774
+      },
+      {
+        "feature": "Education",
+        "min": 1.0,
+        "max": 6.0,
+        "mean": 5.05,
+        "median": 5.0,
+        "std": 0.986,
+        "corr_with_target": -0.1245
+      },
+      {
+        "feature": "Income",
+        "min": 1.0,
+        "max": 8.0,
+        "mean": 6.054,
+        "median": 7.0,
+        "std": 2.071,
+        "corr_with_target": -0.1639
+      }
+    ]
+  },
+  "diabetes_binary_5050split": {
+    "bmi_distribution": [
+      {
+        "key": "<18.5",
+        "label": "<18.5",
+        "total": 653,
+        "No Diabetes": 484,
+        "No Diabetes (%)": 74.12,
+        "Diabetes": 169,
+        "Diabetes (%)": 25.88
+      },
+      {
+        "key": "18.5-24.9",
+        "label": "18.5-24.9",
+        "total": 14460,
+        "No Diabetes": 10532,
+        "No Diabetes (%)": 72.84,
+        "Diabetes": 3928,
+        "Diabetes (%)": 27.16
+      },
+      {
+        "key": "25-29.9",
+        "label": "25-29.9",
+        "total": 24135,
+        "No Diabetes": 13443,
+        "No Diabetes (%)": 55.7,
+        "Diabetes": 10692,
+        "Diabetes (%)": 44.3
+      },
+      {
+        "key": "30-34.9",
+        "label": "30-34.9",
+        "total": 17301,
+        "No Diabetes": 7020,
+        "No Diabetes (%)": 40.58,
+        "Diabetes": 10281,
+        "Diabetes (%)": 59.42
+      },
+      {
+        "key": "35-39.9",
+        "label": "35-39.9",
+        "total": 8112,
+        "No Diabetes": 2443,
+        "No Diabetes (%)": 30.12,
+        "Diabetes": 5669,
+        "Diabetes (%)": 69.88
+      },
+      {
+        "key": "40+",
+        "label": "40+",
+        "total": 6031,
+        "No Diabetes": 1424,
+        "No Diabetes (%)": 23.61,
+        "Diabetes": 4607,
+        "Diabetes (%)": 76.39
+      }
+    ],
+    "bmi_by_class": [
+      {
+        "class_name": "No Diabetes",
+        "mean": 27.77,
+        "median": 27.0,
+        "q25": 24.0,
+        "q75": 31.0
+      },
+      {
+        "class_name": "Diabetes",
+        "mean": 31.94,
+        "median": 31.0,
+        "q25": 27.0,
+        "q75": 35.0
+      }
+    ],
+    "high_bp": [
+      {
+        "key": "0",
+        "label": "No High BP",
+        "total": 30860,
+        "No Diabetes": 22118,
+        "No Diabetes (%)": 71.67,
+        "Diabetes": 8742,
+        "Diabetes (%)": 28.33
+      },
+      {
+        "key": "1",
+        "label": "High BP",
+        "total": 39832,
+        "No Diabetes": 13228,
+        "No Diabetes (%)": 33.21,
+        "Diabetes": 26604,
+        "Diabetes (%)": 66.79
+      }
+    ],
+    "high_chol": [
+      {
+        "key": "0",
+        "label": "No High Chol",
+        "total": 33529,
+        "No Diabetes": 21869,
+        "No Diabetes (%)": 65.22,
+        "Diabetes": 11660,
+        "Diabetes (%)": 34.78
+      },
+      {
+        "key": "1",
+        "label": "High Chol",
+        "total": 37163,
+        "No Diabetes": 13477,
+        "No Diabetes (%)": 36.26,
+        "Diabetes": 23686,
+        "Diabetes (%)": 63.74
+      }
+    ],
+    "gen_hlth": [
+      {
+        "key": "1",
+        "label": "Excellent",
+        "total": 8282,
+        "No Diabetes": 7142,
+        "No Diabetes (%)": 86.24,
+        "Diabetes": 1140,
+        "Diabetes (%)": 13.76
+      },
+      {
+        "key": "2",
+        "label": "Very Good",
+        "total": 19872,
+        "No Diabetes": 13491,
+        "No Diabetes (%)": 67.89,
+        "Diabetes": 6381,
+        "Diabetes (%)": 32.11
+      },
+      {
+        "key": "3",
+        "label": "Good",
+        "total": 23427,
+        "No Diabetes": 9970,
+        "No Diabetes (%)": 42.56,
+        "Diabetes": 13457,
+        "Diabetes (%)": 57.44
+      },
+      {
+        "key": "4",
+        "label": "Fair",
+        "total": 13303,
+        "No Diabetes": 3513,
+        "No Diabetes (%)": 26.41,
+        "Diabetes": 9790,
+        "Diabetes (%)": 73.59
+      },
+      {
+        "key": "5",
+        "label": "Poor",
+        "total": 5808,
+        "No Diabetes": 1230,
+        "No Diabetes (%)": 21.18,
+        "Diabetes": 4578,
+        "Diabetes (%)": 78.82
+      }
+    ],
+    "phys_activity": [
+      {
+        "key": "0",
+        "label": "Inactive",
+        "total": 20993,
+        "No Diabetes": 7934,
+        "No Diabetes (%)": 37.79,
+        "Diabetes": 13059,
+        "Diabetes (%)": 62.21
+      },
+      {
+        "key": "1",
+        "label": "Active",
+        "total": 49699,
+        "No Diabetes": 27412,
+        "No Diabetes (%)": 55.16,
+        "Diabetes": 22287,
+        "Diabetes (%)": 44.84
+      }
+    ],
+    "age_groups": [
+      {
+        "key": "1",
+        "label": "18-24",
+        "total": 979,
+        "No Diabetes": 901,
+        "No Diabetes (%)": 92.03,
+        "Diabetes": 78,
+        "Diabetes (%)": 7.97
+      },
+      {
+        "key": "2",
+        "label": "25-29",
+        "total": 1396,
+        "No Diabetes": 1256,
+        "No Diabetes (%)": 89.97,
+        "Diabetes": 140,
+        "Diabetes (%)": 10.03
+      },
+      {
+        "key": "3",
+        "label": "30-34",
+        "total": 2049,
+        "No Diabetes": 1735,
+        "No Diabetes (%)": 84.68,
+        "Diabetes": 314,
+        "Diabetes (%)": 15.32
+      },
+      {
+        "key": "4",
+        "label": "35-39",
+        "total": 2793,
+        "No Diabetes": 2167,
+        "No Diabetes (%)": 77.59,
+        "Diabetes": 626,
+        "Diabetes (%)": 22.41
+      },
+      {
+        "key": "5",
+        "label": "40-44",
+        "total": 3520,
+        "No Diabetes": 2469,
+        "No Diabetes (%)": 70.14,
+        "Diabetes": 1051,
+        "Diabetes (%)": 29.86
+      },
+      {
+        "key": "6",
+        "label": "45-49",
+        "total": 4648,
+        "No Diabetes": 2906,
+        "No Diabetes (%)": 62.52,
+        "Diabetes": 1742,
+        "Diabetes (%)": 37.48
+      },
+      {
+        "key": "7",
+        "label": "50-54",
+        "total": 6872,
+        "No Diabetes": 3784,
+        "No Diabetes (%)": 55.06,
+        "Diabetes": 3088,
+        "Diabetes (%)": 44.94
+      },
+      {
+        "key": "8",
+        "label": "55-59",
+        "total": 8603,
+        "No Diabetes": 4340,
+        "No Diabetes (%)": 50.45,
+        "Diabetes": 4263,
+        "Diabetes (%)": 49.55
+      },
+      {
+        "key": "9",
+        "label": "60-64",
+        "total": 10112,
+        "No Diabetes": 4379,
+        "No Diabetes (%)": 43.3,
+        "Diabetes": 5733,
+        "Diabetes (%)": 56.7
+      },
+      {
+        "key": "10",
+        "label": "65-69",
+        "total": 10856,
+        "No Diabetes": 4298,
+        "No Diabetes (%)": 39.59,
+        "Diabetes": 6558,
+        "Diabetes (%)": 60.41
+      },
+      {
+        "key": "11",
+        "label": "70-74",
+        "total": 8044,
+        "No Diabetes": 2903,
+        "No Diabetes (%)": 36.09,
+        "Diabetes": 5141,
+        "Diabetes (%)": 63.91
+      },
+      {
+        "key": "12",
+        "label": "75-79",
+        "total": 5394,
+        "No Diabetes": 1991,
+        "No Diabetes (%)": 36.91,
+        "Diabetes": 3403,
+        "Diabetes (%)": 63.09
+      },
+      {
+        "key": "13",
+        "label": "80+",
+        "total": 5426,
+        "No Diabetes": 2217,
+        "No Diabetes (%)": 40.86,
+        "Diabetes": 3209,
+        "Diabetes (%)": 59.14
+      }
+    ],
+    "top_correlations": [
+      {
+        "feature": "GenHlth",
+        "correlation": 0.4076
+      },
+      {
+        "feature": "HighBP",
+        "correlation": 0.3815
+      },
+      {
+        "feature": "BMI",
+        "correlation": 0.2934
+      },
+      {
+        "feature": "HighChol",
+        "correlation": 0.2892
+      },
+      {
+        "feature": "Age",
+        "correlation": 0.2787
+      },
+      {
+        "feature": "DiffWalk",
+        "correlation": 0.2726
+      },
+      {
+        "feature": "Income",
+        "correlation": -0.2244
+      },
+      {
+        "feature": "PhysHlth",
+        "correlation": 0.2131
+      },
+      {
+        "feature": "HeartDiseaseorAttack",
+        "correlation": 0.2115
+      },
+      {
+        "feature": "Education",
+        "correlation": -0.1705
+      },
+      {
+        "feature": "PhysActivity",
+        "correlation": -0.1587
+      },
+      {
+        "feature": "Stroke",
+        "correlation": 0.1254
+      },
+      {
+        "feature": "CholCheck",
+        "correlation": 0.1154
+      },
+      {
+        "feature": "HvyAlcoholConsump",
+        "correlation": -0.0949
+      },
+      {
+        "feature": "MentHlth",
+        "correlation": 0.087
+      },
+      {
+        "feature": "Smoker",
+        "correlation": 0.086
+      },
+      {
+        "feature": "Veggies",
+        "correlation": -0.0793
+      },
+      {
+        "feature": "Fruits",
+        "correlation": -0.0541
+      },
+      {
+        "feature": "Sex",
+        "correlation": 0.0444
+      },
+      {
+        "feature": "NoDocbcCost",
+        "correlation": 0.041
+      },
+      {
+        "feature": "AnyHealthcare",
+        "correlation": 0.0232
+      }
+    ],
+    "indicator_summary_stats": [
+      {
+        "feature": "HighBP",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.563,
+        "median": 1.0,
+        "std": 0.496,
+        "corr_with_target": 0.3815
+      },
+      {
+        "feature": "HighChol",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.526,
+        "median": 1.0,
+        "std": 0.499,
+        "corr_with_target": 0.2892
+      },
+      {
+        "feature": "CholCheck",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.975,
+        "median": 1.0,
+        "std": 0.155,
+        "corr_with_target": 0.1154
+      },
+      {
+        "feature": "BMI",
+        "min": 12.0,
+        "max": 98.0,
+        "mean": 29.857,
+        "median": 29.0,
+        "std": 7.114,
+        "corr_with_target": 0.2934
+      },
+      {
+        "feature": "Smoker",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.475,
+        "median": 0.0,
+        "std": 0.499,
+        "corr_with_target": 0.086
+      },
+      {
+        "feature": "Stroke",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.062,
+        "median": 0.0,
+        "std": 0.241,
+        "corr_with_target": 0.1254
+      },
+      {
+        "feature": "HeartDiseaseorAttack",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.148,
+        "median": 0.0,
+        "std": 0.355,
+        "corr_with_target": 0.2115
+      },
+      {
+        "feature": "PhysActivity",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.703,
+        "median": 1.0,
+        "std": 0.457,
+        "corr_with_target": -0.1587
+      },
+      {
+        "feature": "Fruits",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.612,
+        "median": 1.0,
+        "std": 0.487,
+        "corr_with_target": -0.0541
+      },
+      {
+        "feature": "Veggies",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.789,
+        "median": 1.0,
+        "std": 0.408,
+        "corr_with_target": -0.0793
+      },
+      {
+        "feature": "HvyAlcoholConsump",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.043,
+        "median": 0.0,
+        "std": 0.202,
+        "corr_with_target": -0.0949
+      },
+      {
+        "feature": "AnyHealthcare",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.955,
+        "median": 1.0,
+        "std": 0.207,
+        "corr_with_target": 0.0232
+      },
+      {
+        "feature": "NoDocbcCost",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.094,
+        "median": 0.0,
+        "std": 0.292,
+        "corr_with_target": 0.041
+      },
+      {
+        "feature": "GenHlth",
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 2.837,
+        "median": 3.0,
+        "std": 1.114,
+        "corr_with_target": 0.4076
+      },
+      {
+        "feature": "MentHlth",
+        "min": 0.0,
+        "max": 30.0,
+        "mean": 3.752,
+        "median": 0.0,
+        "std": 8.156,
+        "corr_with_target": 0.087
+      },
+      {
+        "feature": "PhysHlth",
+        "min": 0.0,
+        "max": 30.0,
+        "mean": 5.81,
+        "median": 0.0,
+        "std": 10.062,
+        "corr_with_target": 0.2131
+      },
+      {
+        "feature": "DiffWalk",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.253,
+        "median": 0.0,
+        "std": 0.435,
+        "corr_with_target": 0.2726
+      },
+      {
+        "feature": "Sex",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.457,
+        "median": 0.0,
+        "std": 0.498,
+        "corr_with_target": 0.0444
+      },
+      {
+        "feature": "Age",
+        "min": 1.0,
+        "max": 13.0,
+        "mean": 8.584,
+        "median": 9.0,
+        "std": 2.852,
+        "corr_with_target": 0.2787
+      },
+      {
+        "feature": "Education",
+        "min": 1.0,
+        "max": 6.0,
+        "mean": 4.921,
+        "median": 5.0,
+        "std": 1.029,
+        "corr_with_target": -0.1705
+      },
+      {
+        "feature": "Income",
+        "min": 1.0,
+        "max": 8.0,
+        "mean": 5.698,
+        "median": 6.0,
+        "std": 2.175,
+        "corr_with_target": -0.2244
+      }
+    ]
+  },
+  "diabetes_012": {
+    "bmi_distribution": [
+      {
+        "key": "<18.5",
+        "label": "<18.5",
+        "total": 3127,
+        "No Diabetes": 2930,
+        "No Diabetes (%)": 93.7,
+        "Prediabetes": 28,
+        "Prediabetes (%)": 0.9,
+        "Diabetes": 169,
+        "Diabetes (%)": 5.4
+      },
+      {
+        "key": "18.5-24.9",
+        "label": "18.5-24.9",
+        "total": 68953,
+        "No Diabetes": 64336,
+        "No Diabetes (%)": 93.3,
+        "Prediabetes": 689,
+        "Prediabetes (%)": 1.0,
+        "Diabetes": 3928,
+        "Diabetes (%)": 5.7
+      },
+      {
+        "key": "25-29.9",
+        "label": "25-29.9",
+        "total": 93749,
+        "No Diabetes": 81531,
+        "No Diabetes (%)": 86.97,
+        "Prediabetes": 1526,
+        "Prediabetes (%)": 1.63,
+        "Diabetes": 10692,
+        "Diabetes (%)": 11.4
+      },
+      {
+        "key": "30-34.9",
+        "label": "30-34.9",
+        "total": 53451,
+        "No Diabetes": 41855,
+        "No Diabetes (%)": 78.31,
+        "Prediabetes": 1315,
+        "Prediabetes (%)": 2.46,
+        "Diabetes": 10281,
+        "Diabetes (%)": 19.23
+      },
+      {
+        "key": "35-39.9",
+        "label": "35-39.9",
+        "total": 20663,
+        "No Diabetes": 14346,
+        "No Diabetes (%)": 69.43,
+        "Prediabetes": 648,
+        "Prediabetes (%)": 3.14,
+        "Diabetes": 5669,
+        "Diabetes (%)": 27.44
+      },
+      {
+        "key": "40+",
+        "label": "40+",
+        "total": 13737,
+        "No Diabetes": 8705,
+        "No Diabetes (%)": 63.37,
+        "Prediabetes": 425,
+        "Prediabetes (%)": 3.09,
+        "Diabetes": 4607,
+        "Diabetes (%)": 33.54
+      }
+    ],
+    "bmi_by_class": [
+      {
+        "class_name": "No Diabetes",
+        "mean": 27.74,
+        "median": 27.0,
+        "q25": 24.0,
+        "q75": 30.0
+      },
+      {
+        "class_name": "Prediabetes",
+        "mean": 30.72,
+        "median": 30.0,
+        "q25": 26.0,
+        "q75": 34.0
+      },
+      {
+        "class_name": "Diabetes",
+        "mean": 31.94,
+        "median": 31.0,
+        "q25": 27.0,
+        "q75": 35.0
+      }
+    ],
+    "high_bp": [
+      {
+        "key": "0",
+        "label": "No High BP",
+        "total": 144851,
+        "No Diabetes": 134391,
+        "No Diabetes (%)": 92.78,
+        "Prediabetes": 1718,
+        "Prediabetes (%)": 1.19,
+        "Diabetes": 8742,
+        "Diabetes (%)": 6.04
+      },
+      {
+        "key": "1",
+        "label": "High BP",
+        "total": 108829,
+        "No Diabetes": 79312,
+        "No Diabetes (%)": 72.88,
+        "Prediabetes": 2913,
+        "Prediabetes (%)": 2.68,
+        "Diabetes": 26604,
+        "Diabetes (%)": 24.45
+      }
+    ],
+    "high_chol": [
+      {
+        "key": "0",
+        "label": "No High Chol",
+        "total": 146089,
+        "No Diabetes": 132673,
+        "No Diabetes (%)": 90.82,
+        "Prediabetes": 1756,
+        "Prediabetes (%)": 1.2,
+        "Diabetes": 11660,
+        "Diabetes (%)": 7.98
+      },
+      {
+        "key": "1",
+        "label": "High Chol",
+        "total": 107591,
+        "No Diabetes": 81030,
+        "No Diabetes (%)": 75.31,
+        "Prediabetes": 2875,
+        "Prediabetes (%)": 2.67,
+        "Diabetes": 23686,
+        "Diabetes (%)": 22.01
+      }
+    ],
+    "gen_hlth": [
+      {
+        "key": "1",
+        "label": "Excellent",
+        "total": 45299,
+        "No Diabetes": 43846,
+        "No Diabetes (%)": 96.79,
+        "Prediabetes": 313,
+        "Prediabetes (%)": 0.69,
+        "Diabetes": 1140,
+        "Diabetes (%)": 2.52
+      },
+      {
+        "key": "2",
+        "label": "Very Good",
+        "total": 89084,
+        "No Diabetes": 81489,
+        "No Diabetes (%)": 91.47,
+        "Prediabetes": 1214,
+        "Prediabetes (%)": 1.36,
+        "Diabetes": 6381,
+        "Diabetes (%)": 7.16
+      },
+      {
+        "key": "3",
+        "label": "Good",
+        "total": 75646,
+        "No Diabetes": 60461,
+        "No Diabetes (%)": 79.93,
+        "Prediabetes": 1728,
+        "Prediabetes (%)": 2.28,
+        "Diabetes": 13457,
+        "Diabetes (%)": 17.79
+      },
+      {
+        "key": "4",
+        "label": "Fair",
+        "total": 31570,
+        "No Diabetes": 20755,
+        "No Diabetes (%)": 65.74,
+        "Prediabetes": 1025,
+        "Prediabetes (%)": 3.25,
+        "Diabetes": 9790,
+        "Diabetes (%)": 31.01
+      },
+      {
+        "key": "5",
+        "label": "Poor",
+        "total": 12081,
+        "No Diabetes": 7152,
+        "No Diabetes (%)": 59.2,
+        "Prediabetes": 351,
+        "Prediabetes (%)": 2.91,
+        "Diabetes": 4578,
+        "Diabetes (%)": 37.89
+      }
+    ],
+    "phys_activity": [
+      {
+        "key": "0",
+        "label": "Inactive",
+        "total": 61760,
+        "No Diabetes": 47212,
+        "No Diabetes (%)": 76.44,
+        "Prediabetes": 1489,
+        "Prediabetes (%)": 2.41,
+        "Diabetes": 13059,
+        "Diabetes (%)": 21.14
+      },
+      {
+        "key": "1",
+        "label": "Active",
+        "total": 191920,
+        "No Diabetes": 166491,
+        "No Diabetes (%)": 86.75,
+        "Prediabetes": 3142,
+        "Prediabetes (%)": 1.64,
+        "Diabetes": 22287,
+        "Diabetes (%)": 11.61
+      }
+    ],
+    "age_groups": [
+      {
+        "key": "1",
+        "label": "18-24",
+        "total": 5700,
+        "No Diabetes": 5601,
+        "No Diabetes (%)": 98.26,
+        "Prediabetes": 21,
+        "Prediabetes (%)": 0.37,
+        "Diabetes": 78,
+        "Diabetes (%)": 1.37
+      },
+      {
+        "key": "2",
+        "label": "25-29",
+        "total": 7598,
+        "No Diabetes": 7404,
+        "No Diabetes (%)": 97.45,
+        "Prediabetes": 54,
+        "Prediabetes (%)": 0.71,
+        "Diabetes": 140,
+        "Diabetes (%)": 1.84
+      },
+      {
+        "key": "3",
+        "label": "30-34",
+        "total": 11123,
+        "No Diabetes": 10737,
+        "No Diabetes (%)": 96.53,
+        "Prediabetes": 72,
+        "Prediabetes (%)": 0.65,
+        "Diabetes": 314,
+        "Diabetes (%)": 2.82
+      },
+      {
+        "key": "4",
+        "label": "35-39",
+        "total": 13823,
+        "No Diabetes": 13055,
+        "No Diabetes (%)": 94.44,
+        "Prediabetes": 142,
+        "Prediabetes (%)": 1.03,
+        "Diabetes": 626,
+        "Diabetes (%)": 4.53
+      },
+      {
+        "key": "5",
+        "label": "40-44",
+        "total": 16157,
+        "No Diabetes": 14943,
+        "No Diabetes (%)": 92.49,
+        "Prediabetes": 163,
+        "Prediabetes (%)": 1.01,
+        "Diabetes": 1051,
+        "Diabetes (%)": 6.5
+      },
+      {
+        "key": "6",
+        "label": "45-49",
+        "total": 19819,
+        "No Diabetes": 17765,
+        "No Diabetes (%)": 89.64,
+        "Prediabetes": 312,
+        "Prediabetes (%)": 1.57,
+        "Diabetes": 1742,
+        "Diabetes (%)": 8.79
+      },
+      {
+        "key": "7",
+        "label": "50-54",
+        "total": 26314,
+        "No Diabetes": 22808,
+        "No Diabetes (%)": 86.68,
+        "Prediabetes": 418,
+        "Prediabetes (%)": 1.59,
+        "Diabetes": 3088,
+        "Diabetes (%)": 11.74
+      },
+      {
+        "key": "8",
+        "label": "55-59",
+        "total": 30832,
+        "No Diabetes": 26019,
+        "No Diabetes (%)": 84.39,
+        "Prediabetes": 550,
+        "Prediabetes (%)": 1.78,
+        "Diabetes": 4263,
+        "Diabetes (%)": 13.83
+      },
+      {
+        "key": "9",
+        "label": "60-64",
+        "total": 33244,
+        "No Diabetes": 26809,
+        "No Diabetes (%)": 80.64,
+        "Prediabetes": 702,
+        "Prediabetes (%)": 2.11,
+        "Diabetes": 5733,
+        "Diabetes (%)": 17.25
+      },
+      {
+        "key": "10",
+        "label": "65-69",
+        "total": 32194,
+        "No Diabetes": 24939,
+        "No Diabetes (%)": 77.46,
+        "Prediabetes": 697,
+        "Prediabetes (%)": 2.16,
+        "Diabetes": 6558,
+        "Diabetes (%)": 20.37
+      },
+      {
+        "key": "11",
+        "label": "70-74",
+        "total": 23533,
+        "No Diabetes": 17790,
+        "No Diabetes (%)": 75.6,
+        "Prediabetes": 602,
+        "Prediabetes (%)": 2.56,
+        "Diabetes": 5141,
+        "Diabetes (%)": 21.85
+      },
+      {
+        "key": "12",
+        "label": "75-79",
+        "total": 15980,
+        "No Diabetes": 12132,
+        "No Diabetes (%)": 75.92,
+        "Prediabetes": 445,
+        "Prediabetes (%)": 2.78,
+        "Diabetes": 3403,
+        "Diabetes (%)": 21.3
+      },
+      {
+        "key": "13",
+        "label": "80+",
+        "total": 17363,
+        "No Diabetes": 13701,
+        "No Diabetes (%)": 78.91,
+        "Prediabetes": 453,
+        "Prediabetes (%)": 2.61,
+        "Diabetes": 3209,
+        "Diabetes (%)": 18.48
+      }
+    ],
+    "top_correlations": [
+      {
+        "feature": "GenHlth",
+        "correlation": 0.3026
+      },
+      {
+        "feature": "HighBP",
+        "correlation": 0.2716
+      },
+      {
+        "feature": "BMI",
+        "correlation": 0.2244
+      },
+      {
+        "feature": "DiffWalk",
+        "correlation": 0.2242
+      },
+      {
+        "feature": "HighChol",
+        "correlation": 0.2091
+      },
+      {
+        "feature": "Age",
+        "correlation": 0.185
+      },
+      {
+        "feature": "HeartDiseaseorAttack",
+        "correlation": 0.1803
+      },
+      {
+        "feature": "PhysHlth",
+        "correlation": 0.1763
+      },
+      {
+        "feature": "Income",
+        "correlation": -0.1715
+      },
+      {
+        "feature": "Education",
+        "correlation": -0.1305
+      },
+      {
+        "feature": "PhysActivity",
+        "correlation": -0.1219
+      },
+      {
+        "feature": "Stroke",
+        "correlation": 0.1072
+      },
+      {
+        "feature": "MentHlth",
+        "correlation": 0.0735
+      },
+      {
+        "feature": "CholCheck",
+        "correlation": 0.0675
+      },
+      {
+        "feature": "Smoker",
+        "correlation": 0.0629
+      },
+      {
+        "feature": "Veggies",
+        "correlation": -0.059
+      },
+      {
+        "feature": "HvyAlcoholConsump",
+        "correlation": -0.0579
+      },
+      {
+        "feature": "Fruits",
+        "correlation": -0.0422
+      },
+      {
+        "feature": "NoDocbcCost",
+        "correlation": 0.0354
+      },
+      {
+        "feature": "Sex",
+        "correlation": 0.031
+      },
+      {
+        "feature": "AnyHealthcare",
+        "correlation": 0.0154
+      }
+    ],
+    "indicator_summary_stats": [
+      {
+        "feature": "HighBP",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.429,
+        "median": 0.0,
+        "std": 0.495,
+        "corr_with_target": 0.2716
+      },
+      {
+        "feature": "HighChol",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.424,
+        "median": 0.0,
+        "std": 0.494,
+        "corr_with_target": 0.2091
+      },
+      {
+        "feature": "CholCheck",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.963,
+        "median": 1.0,
+        "std": 0.19,
+        "corr_with_target": 0.0675
+      },
+      {
+        "feature": "BMI",
+        "min": 12.0,
+        "max": 98.0,
+        "mean": 28.382,
+        "median": 27.0,
+        "std": 6.609,
+        "corr_with_target": 0.2244
+      },
+      {
+        "feature": "Smoker",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.443,
+        "median": 0.0,
+        "std": 0.497,
+        "corr_with_target": 0.0629
+      },
+      {
+        "feature": "Stroke",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.041,
+        "median": 0.0,
+        "std": 0.197,
+        "corr_with_target": 0.1072
+      },
+      {
+        "feature": "HeartDiseaseorAttack",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.094,
+        "median": 0.0,
+        "std": 0.292,
+        "corr_with_target": 0.1803
+      },
+      {
+        "feature": "PhysActivity",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.757,
+        "median": 1.0,
+        "std": 0.429,
+        "corr_with_target": -0.1219
+      },
+      {
+        "feature": "Fruits",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.634,
+        "median": 1.0,
+        "std": 0.482,
+        "corr_with_target": -0.0422
+      },
+      {
+        "feature": "Veggies",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.811,
+        "median": 1.0,
+        "std": 0.391,
+        "corr_with_target": -0.059
+      },
+      {
+        "feature": "HvyAlcoholConsump",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.056,
+        "median": 0.0,
+        "std": 0.23,
+        "corr_with_target": -0.0579
+      },
+      {
+        "feature": "AnyHealthcare",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.951,
+        "median": 1.0,
+        "std": 0.216,
+        "corr_with_target": 0.0154
+      },
+      {
+        "feature": "NoDocbcCost",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.084,
+        "median": 0.0,
+        "std": 0.278,
+        "corr_with_target": 0.0354
+      },
+      {
+        "feature": "GenHlth",
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 2.511,
+        "median": 2.0,
+        "std": 1.068,
+        "corr_with_target": 0.3026
+      },
+      {
+        "feature": "MentHlth",
+        "min": 0.0,
+        "max": 30.0,
+        "mean": 3.185,
+        "median": 0.0,
+        "std": 7.413,
+        "corr_with_target": 0.0735
+      },
+      {
+        "feature": "PhysHlth",
+        "min": 0.0,
+        "max": 30.0,
+        "mean": 4.242,
+        "median": 0.0,
+        "std": 8.718,
+        "corr_with_target": 0.1763
+      },
+      {
+        "feature": "DiffWalk",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.168,
+        "median": 0.0,
+        "std": 0.374,
+        "corr_with_target": 0.2242
+      },
+      {
+        "feature": "Sex",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.44,
+        "median": 0.0,
+        "std": 0.496,
+        "corr_with_target": 0.031
+      },
+      {
+        "feature": "Age",
+        "min": 1.0,
+        "max": 13.0,
+        "mean": 8.032,
+        "median": 8.0,
+        "std": 3.054,
+        "corr_with_target": 0.185
+      },
+      {
+        "feature": "Education",
+        "min": 1.0,
+        "max": 6.0,
+        "mean": 5.05,
+        "median": 5.0,
+        "std": 0.986,
+        "corr_with_target": -0.1305
+      },
+      {
+        "feature": "Income",
+        "min": 1.0,
+        "max": 8.0,
+        "mean": 6.054,
+        "median": 7.0,
+        "std": 2.071,
+        "corr_with_target": -0.1715
+      }
+    ]
+  }
+}
